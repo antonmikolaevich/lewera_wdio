@@ -1,0 +1,17 @@
+{
+  "name": "js-atm-course",
+  "version": "1.0.0",
+  "description": "Repository created for mentoring program Practical Tasks submission.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://git.epam.com/sylwia_lewera/js-atm-course.git"
+  },
+  "keywords": [],
+  "author": "Sylwia_Lewera@epam.com",
+  "license": "EPAM Systems, Inc. All Rights Reserved.",
+  "type": "commonjs"
+}
