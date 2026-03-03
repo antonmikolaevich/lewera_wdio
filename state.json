@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "TRi.ilQdfGoaiAU80SnqjkD6YXjL0wT1CczHcw.iaLI-1772541311-1.0.1.1-..XZgLiYUskfKfa02FHURexLrpTTWY8UAngSykTMjut85YWtmvxZ0OKaLMSLyXG7hiG1H85rWJhdLiXGhO5J7NPfn6cW6mQ5vLMh7mN6un4",
+      "domain": ".www.epam.com",
+      "path": "/",
+      "expires": 1772543110.021385,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://challenges.cloudflare.com",
+      "localStorage": [
+        {
+          "name": "cf.turnstile.u",
+          "value": "un7CSmn_1ATWUL1ZySzIc8Elgl1s8RVcazKIclxXAz8-1772541312-1.3.1.1-MzDu64Sfp3oDgiJQ8qu1.M.lvPAgGiKCKUoz6Ctqi8T7P0NsCJEA5eLz3S3yWMbWkxVbTNJ1ygGU.zTUvGa04g"
+        }
+      ]
+    }
+  ]
+}
